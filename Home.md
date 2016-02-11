@@ -15,6 +15,15 @@ Download the latest Beta release
 Download the latest Alpha release
 * https://github.com/indianpoptart/RadioControl/releases/tag/v2.1-alpha7
 
+## FAQ
+**Q: The app isn't switching wifi/airplane mode on/off**
+
+`A: Check to make sure that you have root access, and that your Su manager app is allowing RadioControl to run root commands`
+
+**Q: I entered my SSID but the app isn't working**
+
+`A: Sorry about the bad wording in the app(Fixed in v3.0-beta1). When you connect to a WiFi network, the app checks the entered ssids. If the current ssid matches the one in the list, the app pauses execution. It runs automatically, and usually most people don't need the SSID disabler unless a certain WiFi network doesn't support VoIP or SMS over WiFI`
+
 ## Usage
 `RadioControl can be enabled and disabled with a toggle switch on the main screen (Will be coming soon for the stable channel)`
 
