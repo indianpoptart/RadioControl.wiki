@@ -28,7 +28,7 @@ Download the latest Alpha release
 
 **Q: The app crashes when trying to switch airplanemode/wifi**
 
-`A1: Open the navigation drawer(swipe from the left) and click settings. Click network settings and then press OK when a dialog shows up. It should start working without crashing (Fixed in v3.0-beta3)`
+`A: Open the navigation drawer(swipe from the left) and click settings. Click network settings and then press OK when a dialog shows up. It should start working without crashing (Fixed in v3.0-beta3)`
 
 ## Usage
 `RadioControl can be enabled and disabled with a toggle switch on the main screen (Will be coming soon for the stable channel)`
