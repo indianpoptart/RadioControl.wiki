@@ -10,7 +10,7 @@ Download the latest **Stable** release here
 * https://github.com/indianpoptart/RadioControl/releases/latest
 
 Download the latest Beta release
-* https://github.com/indianpoptart/RadioControl/releases/tag/v3.0-beta1
+* https://github.com/indianpoptart/RadioControl/releases/tag/v3.0-beta3
 
 Download the latest Alpha release
 * https://github.com/indianpoptart/RadioControl/releases/tag/v2.1-alpha7
@@ -58,17 +58,17 @@ Download the latest Alpha release
 * Click the Enable internet access alert
 * **Optional** Click Notification settings below and check whichever settings you need. By default, they are all disabled. 
 * If you like, you can test it out on a dummy network to see if it works.
-* **Side Note**: The current beta `v3.0-beta1` has a small bug where the notification shows up on WiFi connect. Therefore, the service is still experimental. You can always check for internet access yourself by opening a webpage, or doing a speedtest
+* **Side Note**: The current beta `v3.0-beta3` has a small bug where the notification sometimes shows up on WiFi connect. Therefore, the service is still experimental. You can always check for internet access yourself by opening a webpage, or doing a speedtest
 
-##### How to use enable easter egg mode (For debugging)
+##### How to use enable developer mode (For debugging)
 ###### Instructions for latest Stable release
 `Currently unavailable`
 
 ###### Instructions for latest Beta release
-`Easter egg mode displays two buttons on the main screen. One for a link speed test, and the other for a ping test. When pressed, the link speed button will show your current link speed to the connected WiFi router. The ping test button will let you know if your current connection is able to connect to the internet.`
+`Developer mode mode displays two buttons on the main screen. One for a link speed test, and the other for a ping test. When pressed, the link speed button will show your current link speed to the connected WiFi router. The ping test button will let you know if your current connection is able to connect to the internet.`
 * Open the app
 * Swipe the drawer open from the left side of the screen.
 * Click about
-* Click the version number 7 times, a toast will let you know that you enabled easter egg mode
+* Click the version number 7 times, a toast will let you know that you enabled developer mode mode
 * When you return to the main screen you will see the link speed and ping test buttons.
-* **Side Note**: Easter egg mode can be disabled the same way it was enabled
+* **Side Note**: Developer mode mode can be disabled the same way it was enabled
