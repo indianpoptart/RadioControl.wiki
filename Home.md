@@ -30,8 +30,20 @@ Download the latest Alpha release
 
 `A: Open the navigation drawer(swipe from the left) and click settings. Click network settings and then press OK when a dialog shows up. It should start working without crashing (Fixed in v3.0)`
 
+**Q: I'm having a problem with Bluetooth disconnects, or other airplane mode related problems**
+
+`A1: Download the latest beta, and go into settings and enable Alternate root mode. This should only disable the cell radio and has nothing to do with airplane mode`
+
+**Q: I'm having a problem with the above solution and my radio wont enable**
+
+`A1: Disable the alternate root mode and toggle airplane mode to fix any problems. Contact me and let me know your device and OS. If possible, give me a logcat reading for RadioControl`
+
+**Q: What even is the alternate root mode?**
+
+`A1: It runs a command that disables the cell radio, basically like taking out your SIM card when connected to WiFi, then reconnecting it when you lose WiFi. The standard command enables Airplane mode which for some reason disables bluetooth for some users`
+
 ## Usage
-`RadioControl can be enabled and disabled with a toggle switch on the main screen (Will be coming soon for the stable channel)`
+`RadioControl can be enabled and disabled with a toggle switch on the main screen
 
 ##### How to use the SSID disabler (Experimental)
 
