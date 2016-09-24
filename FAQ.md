@@ -1,20 +1,6 @@
 
 **RadioControl** is an android app that auto toggles wifi and cell radio for maximum battery life
 
-## Installing
-
-Download the latest **Play Store** release here
-* https://play.google.com/store/apps/details?id=com.nikhilparanjape.radiocontrol
-
-Download the latest **Stable** release here
-* https://github.com/indianpoptart/RadioControl/releases/latest
-
-Download the latest Beta release
-* https://github.com/indianpoptart/RadioControl/releases/tag/v3.0-beta9
-
-Download the latest Alpha release
-* https://github.com/indianpoptart/RadioControl/releases/tag/v2.1-alpha7
-
 ## FAQ
 **Q: The app isn't switching wifi/airplane mode on/off**
 
