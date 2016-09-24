@@ -35,7 +35,7 @@
 ##### How to use the Alternate Root Command
 ###### Instructions for latest Beta release(v4.1-beta4)
 `This runs a command that disables the cell radio, basically like taking out your SIM card when connected to WiFi, then reconnecting it when you lose WiFi. The standard command enables Airplane mode which for some reason disables bluetooth for some users.`
-* Turn off WiFi/Be on LTE
+* Turn off WiFi/ Be on LTE
 * Wait for the app to turn off airplane mode and go to LTE(Do this manually if it doesn't work)
 * Open the app
 * Swipe the drawer open from the left side of the screen, or tap the hamburger icon on the top left
