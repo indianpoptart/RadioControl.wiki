@@ -40,7 +40,7 @@ Download the latest Alpha release
 
 **Q: What even is the alternate root mode?**
 
-`A1: It runs a command that disables the cell radio, basically like taking out your SIM card when connected to WiFi, then reconnecting it when you lose WiFi. The standard command enables Airplane mode which for some reason disables bluetooth for some users`
+`A1: It runs a command that disables the cell radio, basically like taking out your SIM card when connected to WiFi, then reconnecting it when you lose WiFi. The standard command enables Airplane mode which for some reason disables bluetooth for some users. To enable this, first turn off WiFi, and wait for LTE/3G to show up. Then go into the app settings and click Alternate root command. Enable WiFi, and you will notice that the cell bars have gone blank. That means it worked!`
 
 ## Usage
 `RadioControl can be enabled and disabled with a toggle switch on the main screen
