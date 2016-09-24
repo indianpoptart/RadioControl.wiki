@@ -1,1 +1,1 @@
-Questions or need help? Create an issue [here](https://github.com/indianpoptart/RadioControl/issues/new)
+Questions or need help? Check the current issues [here](https://github.com/indianpoptart/RadioControl/issues) or create an issue [here.](https://github.com/indianpoptart/RadioControl/issues/new)
