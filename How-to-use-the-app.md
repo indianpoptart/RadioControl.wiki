@@ -1,5 +1,5 @@
 ## Usage
-`RadioControl can be enabled and disabled with a toggle switch on the main screen
+RadioControl can be enabled and disabled with a toggle switch on the main screen
 
 ##### How to use the SSID disabler
 ###### Instructions for latest Stable release (v4.0)
@@ -33,7 +33,7 @@
 * **Side Note**: Developer mode mode can be disabled the same way it was enabled
 
 ##### How to use the Alternate Root Command
-###### Instructions for latest Beta release(v4.1-beta4)
+###### Instructions for latest Beta release(v4.1-beta8)
 `This runs a command that disables the cell radio, basically like taking out your SIM card when connected to WiFi, then reconnecting it when you lose WiFi. The standard command enables Airplane mode which for some reason disables bluetooth for some users.`
 * Turn off WiFi/ Be on LTE
 * Wait for the app to turn off airplane mode and go to LTE(Do this manually if it doesn't work)
@@ -41,4 +41,15 @@
 * Swipe the drawer open from the left side of the screen, or tap the hamburger icon on the top left
 * Click Settings
 * Click Alternate root command(make sure it is checked)
+* Accept the location permission(Needed to check cell radio information)
 * Turn on WiFi and check that the cell icon goes blank, that means it worked
+
+##### How to use the Phone Call Check
+###### Instructions for latest Beta release(v4.1-beta8)
+`This check for an incoming/outgoing call and will turn the cell radio/turn off airplane mode when the call connects. This is so you can leave a wifi network without dropping the call`
+* Open the app
+* Swipe the drawer open from the left side of the screen, or tap the hamburger icon on the top left
+* Click Settings
+* Click Enable Phone Call Check
+* Accept the phone state permission (Needed to check phone states)
+* Test it out and let me know if it doesn't work
