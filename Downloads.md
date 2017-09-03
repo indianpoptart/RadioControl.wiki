@@ -6,5 +6,5 @@ Download the latest **Play Store** release here
 Download the latest **Stable** release here
 * https://github.com/indianpoptart/RadioControl/releases/latest
 
-Download the latest Beta release
-* https://github.com/indianpoptart/RadioControl/releases/tag/v4.1-beta8
+Download the latest Pre-release here
+* https://github.com/indianpoptart/RadioControl/releases/
